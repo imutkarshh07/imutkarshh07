@@ -113,13 +113,10 @@ Solo build at PromptWars x Quad Patna, AgriTech Bihar track.
 
 ### 05 / BCL
 
-`Box Cricket League` `with Sanny` `source link pending`
+`React` `with Sanny` `source link pending`
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/bcl-mobile.svg">
-    <img src="assets/bcl.svg" alt="BCL modules: match information, live matches and countdowns, teams and players, leaderboards, auction and bidding, admin and scorer interfaces" width="100%">
-  </picture>
+  <img src="assets/shots/bcl.webp" alt="BCL home page: the OWN THE GAME hero, a next match card with a live countdown, and the match venue" width="100%">
 </p>
 
 A league management website for box cricket, built with [Sanny](https://github.com/Sanny1921):
@@ -127,6 +124,8 @@ homepage and match information, live matches and match countdowns, teams and pla
 and rankings, an auction and bidding interface, and admin and scorer interfaces.
 
 Collaborative build. I worked on the website development and the UI. Repository link to follow.
+
+[Live](https://box-cricket-league.onrender.com) · Repository pending
 
 ### 06 / Valor Cup
 
