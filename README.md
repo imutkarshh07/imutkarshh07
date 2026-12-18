@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/profile-banner-mobile.webp">
-    <img src="assets/profile-banner.webp" alt="Utkarsh Mishra, frontend developer, builder, learner" width="100%">
+    <img src="assets/profile-banner.webp" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
   </picture>
 </p>
 
