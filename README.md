@@ -11,7 +11,7 @@
 
 ## I learn by shipping
 
-I'm a B.Tech CSE (AI-ML) student in Patna, and almost everything I know came from building something
+I'm a B.Tech CSE (AI-ML) student, and almost everything I know came from building something
 with a deadline attached to it.
 
 A crop advisor for Bihar farmers, built solo in a three hour hackathon. An anonymous focus timer a
@@ -85,7 +85,7 @@ nearest major river and forecast rain. The Gemini call is constrained to a curat
 and KVK notes and has to answer in a fixed JSON shape, so the advice stays grounded. A ~40 KB static
 page with the API key held server side, built to open on a basic phone.
 
-Solo build at PromptWars x Quad Patna, AgriTech Bihar track.
+Solo build at PromptWars x Quad.
 
 [Live](https://fasal-saathi-eight.vercel.app/) · [Repository](https://github.com/imutkarshh07/fasal-saathi)
 
@@ -113,7 +113,7 @@ Collaborative build. I worked on the website development and the UI. Repository 
   <img src="assets/shots/valor-cup.webp" alt="Valor Cup home page with season banner, points table and latest results" width="100%">
 </p>
 
-The inter team sports league platform for Quad AI School, Patna: teams, fixtures, points tables,
+An inter team sports league platform: teams, fixtures, points tables,
 results, player profiles, stats and a gallery, with an admin panel for the people running the league.
 Fixtures and live scorecards appear once they are published for the season.
 
@@ -193,7 +193,7 @@ linux-networking
 
 Most of what I know about shipping came from these.
 
-**PromptWars x Quad Patna**, December 2026. The problem statement dropped on the day and the clock
+**PromptWars x Quad**, December 2026. The problem statement dropped on the day and the clock
 gave everyone three hours. I went solo on the AgriTech Bihar track and shipped
 [Fasal Saathi](https://github.com/imutkarshh07/fasal-saathi): soil card reading, a flood risk model
 and a Hindi crop calendar, built and deployed inside the window. The lesson was not about writing
