@@ -16,7 +16,7 @@
   <rect width="1200" height="720" fill="url(#g1)"/>
   <rect x="0" y="0" width="1200" height="3" fill="#1677FF" fill-opacity="0.85"/>
 
-  <text x="70" y="78" font-family="'JetBrains Mono',Menlo,Consolas,monospace" font-size="17" fill="#00C8FF">01 / ESPARK</text>
+  <text x="70" y="78" font-family="'JetBrains Mono',Menlo,Consolas,monospace" font-size="17" fill="#00C8FF">06 / ESPARK</text>
   <text x="1130" y="78" text-anchor="end" font-family="'JetBrains Mono',Menlo,Consolas,monospace" font-size="15" fill="#8B9BB4">system as built</text>
   <text x="70" y="132" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#EAF2FF">Four services, one diagnostic loop</text>
   <text x="70" y="168" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#8B9BB4">Upload notes, sit a generated test, and get told why each wrong answer was wrong.</text>

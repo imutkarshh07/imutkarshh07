@@ -16,7 +16,7 @@
   <rect width="640" height="862" fill="url(#mg1)"/>
   <rect x="0" y="0" width="640" height="3" fill="#1677FF" fill-opacity="0.85"/>
 
-  <text x="32" y="44" font-family="'JetBrains Mono',Menlo,Consolas,monospace" font-size="17" fill="#00C8FF">01 / ESPARK</text>
+  <text x="32" y="44" font-family="'JetBrains Mono',Menlo,Consolas,monospace" font-size="17" fill="#00C8FF">06 / ESPARK</text>
   <text x="608" y="44" text-anchor="end" font-family="'JetBrains Mono',Menlo,Consolas,monospace" font-size="15" fill="#8B9BB4">system as built</text>
 
   <text x="32" y="88" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#EAF2FF">Four services, one loop</text>
