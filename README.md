@@ -37,10 +37,7 @@ The screenshots are the live apps, not mockups. Every card links to the code.
 `React Native · Expo` `Node · Express` `Supabase` `FastAPI · ChromaDB` `Gemini`
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/espark-mobile.svg">
-    <img src="assets/espark.svg" alt="ESpark architecture: Expo app and React web portal calling an Express API, which calls a FastAPI RAG service and Supabase" width="100%">
-  </picture>
+  <img src="assets/shots/espark-app.webp" alt="ESpark home screen: Practice Test, Doubt Solver, Focus Timer and Leaderboard" width="380">
 </p>
 
 A study app that closes the loop after a wrong answer. You bring a chapter, ESpark generates a test
@@ -51,6 +48,13 @@ Four services: an Expo mobile app, a React web portal, an Express API, and a sep
 service that does extraction, chunking, embeddings and the Gemini calls. Tenants are separated in
 Postgres row level security, so one student's documents, attempts and mistakes are unreachable from
 another student's session.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/espark-mobile.svg">
+    <img src="assets/espark.svg" alt="ESpark architecture: Expo app and React web portal calling an Express API, which calls a FastAPI RAG service and Supabase" width="620">
+  </picture>
+</p>
 
 [Repository](https://github.com/imutkarshh07/Espark) · no public deploy yet
 
