@@ -154,9 +154,7 @@ another student's session.
 
 ## Tools I've shipped with
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,python,postgres,supabase,mongodb,git,vercel,html,css&perline=7&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, PostgreSQL, Supabase, MongoDB, Git, Vercel, HTML, CSS">
-</p>
+<p align="center"><code>React · TypeScript · Node · Python · Postgres · Supabase</code></p>
 
 <p align="center"><code>also: FastAPI · ChromaDB · Gemini API · Open-Meteo · service workers</code></p>
 
@@ -208,22 +206,7 @@ development and the UI.
 
 <br>
 
-<p><code>06 / ANALYTICS</code></p>
-
-## The graph so far
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imutkarshh07&show_icons=true&include_all_commits=true&hide=prs,issues,contribs&bg_color=050B16&title_color=1677FF&icon_color=00C8FF&text_color=EAF2FF&border_color=172A43" alt="GitHub statistics for imutkarshh07">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imutkarshh07&layout=compact&langs_count=8&bg_color=050B16&title_color=1677FF&text_color=EAF2FF&border_color=172A43" alt="Most used languages for imutkarshh07">
-</p>
-
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=imutkarshh07&background=050B16&border=172A43&stroke=172A43&ring=1677FF&fire=00C8FF&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=00C8FF&sideLabels=8B9BB4&dates=8B9BB4" alt="Contribution streak for imutkarshh07">
-</p>
-
-<br>
-
-<p><code>07 / END OF FILE</code></p>
+<p><code>06 / END OF FILE</code></p>
 
 <h3 align="center">Still learning. Still building. Still shipping.</h3>
 
