@@ -42,19 +42,19 @@
 <text x="36" y="24" font-family="DM" font-size="9.5" letter-spacing="1.6" fill="#a9a9a5">IMUTKARSHH07</text>
 <text x="422" y="24" text-anchor="end" font-family="DM" font-size="9.5" letter-spacing="1.6" fill="#a9a9a5">PROFILE CARD</text>
 <g clip-path="url(#nl1)"><text class="l" style="animation-delay:0.12s" x="24.0" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">U</text>
-<text class="l" style="animation-delay:0.15s" x="53.3" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">T</text>
-<text class="l" style="animation-delay:0.19s" x="82.9" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">K</text>
-<text class="l" style="animation-delay:0.23s" x="113.7" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">A</text>
-<text class="l" style="animation-delay:0.26s" x="144.7" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">R</text>
-<text class="l" style="animation-delay:0.30s" x="174.0" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">S</text>
-<text class="l" style="animation-delay:0.33s" x="201.8" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">H</text></g>
+<text class="l" style="animation-delay:0.15s" x="54.3" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">T</text>
+<text class="l" style="animation-delay:0.19s" x="84.9" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">K</text>
+<text class="l" style="animation-delay:0.23s" x="116.7" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">A</text>
+<text class="l" style="animation-delay:0.26s" x="148.7" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">R</text>
+<text class="l" style="animation-delay:0.30s" x="179.0" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">S</text>
+<text class="l" style="animation-delay:0.33s" x="207.8" y="330" font-family="BC" font-weight="800" font-size="60" fill="#f1ede5">H</text></g>
 <g clip-path="url(#nl2)"><text class="l" style="animation-delay:0.28s" x="24.0" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">M</text>
-<text class="l" style="animation-delay:0.32s" x="58.0" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">I</text>
-<text class="l" style="animation-delay:0.35s" x="72.6" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">S</text>
-<text class="l" style="animation-delay:0.39s" x="100.3" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">H</text>
-<text class="l" style="animation-delay:0.42s" x="129.8" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">R</text>
-<text class="l" style="animation-delay:0.46s" x="159.2" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">A</text></g>
-<rect class="in" x="24" y="406" width="206.8" height="2.5" fill="#e8753d"/>
+<text class="l" style="animation-delay:0.32s" x="59.0" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">I</text>
+<text class="l" style="animation-delay:0.35s" x="74.6" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">S</text>
+<text class="l" style="animation-delay:0.39s" x="103.3" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">H</text>
+<text class="l" style="animation-delay:0.42s" x="133.8" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">R</text>
+<text class="l" style="animation-delay:0.46s" x="164.2" y="390" font-family="BC" font-weight="800" font-size="60" fill="#e8753d">A</text></g>
+<rect class="in" x="24" y="406" width="212.8" height="2.5" fill="#e8753d"/>
 <clipPath id="tkm"><rect x="24.0" y="422.0" width="392.0" height="15.8"/></clipPath>
 <g clip-path="url(#tkm)">
 <g class="tk" style="animation-duration:15.0s">
@@ -62,8 +62,8 @@
 <text x="515.1" y="432.0" font-family="DM" font-size="10" letter-spacing="1.6" fill="#e8753d">FRONTEND ENGINEERING   /   WEB SECURITY   /   AI / ML   /   SHIPS FAST   /   </text>
 <text x="1000.2" y="432.0" font-family="DM" font-size="10" letter-spacing="1.6" fill="#e8753d">FRONTEND ENGINEERING   /   WEB SECURITY   /   AI / ML   /   SHIPS FAST   /   </text>
 </g></g>
-<rect x="24.0" y="422.0" width="34" height="15.8" fill="url(#tf)"/>
-<rect x="382.0" y="422.0" width="34" height="15.8" fill="url(#tf2)"/>
+<rect x="24.0" y="416.8" width="78.8" height="32.6" fill="url(#tf)"/>
+<rect x="337.2" y="416.8" width="78.8" height="32.6" fill="url(#tf2)"/>
 <line x1="24.0" y1="416.8" x2="416.0" y2="416.8" stroke="#f1ede5" stroke-opacity=".10"/>
 <line x1="24.0" y1="438.5" x2="416.0" y2="438.5" stroke="#f1ede5" stroke-opacity=".10"/>
 <rect x="24" y="452" width="122" height="74" fill="#151619" stroke="#f1ede5" stroke-opacity=".07"/>
