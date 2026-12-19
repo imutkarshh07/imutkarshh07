@@ -25,7 +25,10 @@
       @keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
       .stat{animation:st .8s cubic-bezier(.2,.8,.2,1) both}
       @keyframes st{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-      @media (prefers-reduced-motion: reduce){*{animation:none !important}.r0{opacity:1}.r1,.r2,.r3{display:none}}
+text[font-family="BC"]{font-family:BC,'Arial Narrow','Helvetica Neue',Arial,sans-serif}
+      text[font-family="DM"]{font-family:DM,ui-monospace,'Courier New',monospace}
+      text[font-family="IN"]{font-family:IN,-apple-system,'Segoe UI',Arial,sans-serif}
+            @media (prefers-reduced-motion: reduce){*{animation:none !important}.r0{opacity:1}.r1,.r2,.r3{display:none}}
     
 </style>
 <defs>
