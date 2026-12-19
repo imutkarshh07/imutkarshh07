@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=2">
-    <img src="assets/hero.svg?v=2" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
+    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=3">
+    <img src="assets/hero.svg?v=3" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
   </picture>
 </p>
 
 <br>
 
-<img src="assets/sec-about.svg?v=2" alt="01 // About, I learn by shipping" width="100%">
+<img src="assets/sec-about.svg?v=3" alt="01 // About, I learn by shipping" width="100%">
 
 I'm a B.Tech CSE (AI-ML) student, and almost everything I know came from building something
 with a deadline attached to it.
@@ -24,7 +24,7 @@ and web security.
 
 <br>
 
-<img src="assets/sec-work.svg?v=2" alt="02 // Selected work, things I actually shipped" width="100%">
+<img src="assets/sec-work.svg?v=3" alt="02 // Selected work, things I actually shipped" width="100%">
 
 The screenshots are the live apps, not mockups. Every card links to the code.
 
@@ -146,7 +146,7 @@ another student's session.
 
 <br>
 
-<img src="assets/sec-stack.svg?v=2" alt="03 // Stack, tools I've shipped with" width="100%">
+<img src="assets/sec-stack.svg?v=3" alt="03 // Stack, tools I've shipped with" width="100%">
 
 <p align="center"><code>React · TypeScript · Node · Python · Postgres · Supabase</code></p>
 
@@ -154,7 +154,7 @@ another student's session.
 
 <br>
 
-<img src="assets/sec-explore.svg?v=2" alt="04 // Currently exploring, what I'm learning right now" width="100%">
+<img src="assets/sec-explore.svg?v=3" alt="04 // Currently exploring, what I'm learning right now" width="100%">
 
 ```txt
 $ ls -1 ~/learning
@@ -177,7 +177,7 @@ linux-networking
 
 <br>
 
-<img src="assets/sec-hack.svg?v=2" alt="05 // Hackathons and collaboration, built under a clock and with other people" width="100%">
+<img src="assets/sec-hack.svg?v=3" alt="05 // Hackathons and collaboration, built under a clock and with other people" width="100%">
 
 Most of what I know about shipping came from these.
 
@@ -196,7 +196,7 @@ development and the UI.
 
 <br>
 
-<img src="assets/sec-end.svg?v=2" alt="06 // End of file, still learning, still building" width="100%">
+<img src="assets/sec-end.svg?v=3" alt="06 // End of file, still learning, still building" width="100%">
 
 <p align="center">Let's build something meaningful.</p>
 
