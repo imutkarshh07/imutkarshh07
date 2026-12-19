@@ -1,15 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/profile-banner-mobile.webp">
-    <img src="assets/profile-banner.webp" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
+    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=1">
+    <img src="assets/hero.svg?v=1" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
   </picture>
 </p>
 
 <br>
 
-<p><code>01 / ABOUT</code></p>
-
-## I learn by shipping
+<img src="assets/sec-about.svg?v=1" alt="01 // About, I learn by shipping" width="100%">
 
 I'm a B.Tech CSE (AI-ML) student, and almost everything I know came from building something
 with a deadline attached to it.
@@ -26,13 +24,11 @@ and web security.
 
 <br>
 
-<p><code>02 / SELECTED WORK</code></p>
-
-## Things I actually shipped
+<img src="assets/sec-work.svg?v=1" alt="02 // Selected work, things I actually shipped" width="100%">
 
 The screenshots are the live apps, not mockups. Every card links to the code.
 
-### 01 / NoText
+### 01 // NoText
 
 `Vanilla JS` `localStorage` `BroadcastChannel` `prototype`
 
@@ -51,7 +47,7 @@ what is real and what is still UI.
 
 [Repository](https://github.com/imutkarshh07/NoText)
 
-### 02 / Focus League
+### 02 // Focus League
 
 `Vanilla JS` `Vercel` `Postgres` `PWA`
 
@@ -68,7 +64,7 @@ Built for a study group that wanted consistency without turning studying into a 
 
 [Live](https://focus-league-app.vercel.app) · [Repository](https://github.com/imutkarshh07/focus-league)
 
-### 03 / Fasal Saathi
+### 03 // Fasal Saathi
 
 `Vanilla JS` `Node proxy` `Gemini vision` `Open-Meteo` `Hindi-first`
 
@@ -89,7 +85,7 @@ Solo build at PromptWars x Quad.
 
 [Live](https://fasal-saathi-eight.vercel.app/) · [Repository](https://github.com/imutkarshh07/fasal-saathi)
 
-### 04 / BCL
+### 04 // BCL
 
 `React` `with Sanny` `source link pending`
 
@@ -105,7 +101,7 @@ Collaborative build. I worked on the website development and the UI. Repository 
 
 [Live](https://box-cricket-league.onrender.com) · Repository pending
 
-### 05 / Valor Cup
+### 05 // Valor Cup
 
 `Next.js` `MongoDB` `Vercel Blob` `ongoing`
 
@@ -122,7 +118,7 @@ frontend, mostly on how fast the pages arrive on a phone.
 
 [Live](https://valorcup.vercel.app)
 
-### 06 / ESpark
+### 06 // ESpark
 
 `React Native · Expo` `Node · Express` `Supabase` `FastAPI · ChromaDB` `Gemini`
 
@@ -150,9 +146,7 @@ another student's session.
 
 <br>
 
-<p><code>03 / STACK</code></p>
-
-## Tools I've shipped with
+<img src="assets/sec-stack.svg?v=1" alt="03 // Stack, tools I've shipped with" width="100%">
 
 <p align="center"><code>React · TypeScript · Node · Python · Postgres · Supabase</code></p>
 
@@ -160,9 +154,7 @@ another student's session.
 
 <br>
 
-<p><code>04 / CURRENTLY EXPLORING</code></p>
-
-## What I'm learning right now
+<img src="assets/sec-explore.svg?v=1" alt="04 // Currently exploring, what I'm learning right now" width="100%">
 
 ```txt
 $ ls -1 ~/learning
@@ -185,9 +177,7 @@ linux-networking
 
 <br>
 
-<p><code>05 / HACKATHONS & COLLABORATION</code></p>
-
-## Built under a clock, and with other people
+<img src="assets/sec-hack.svg?v=1" alt="05 // Hackathons and collaboration, built under a clock and with other people" width="100%">
 
 Most of what I know about shipping came from these.
 
@@ -206,9 +196,7 @@ development and the UI.
 
 <br>
 
-<p><code>06 / END OF FILE</code></p>
-
-<h3 align="center">Still learning. Still building. Still shipping.</h3>
+<img src="assets/sec-end.svg?v=1" alt="06 // End of file, still learning, still building" width="100%">
 
 <p align="center">Let's build something meaningful.</p>
 
