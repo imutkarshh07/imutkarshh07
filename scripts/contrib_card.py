@@ -127,7 +127,7 @@ def build(days, mobile=False):
     d7_fs = 7 if mobile else 8
     d7_col = rule_w / 7.0
 
-    legend_y = d7_y + (16 if mobile else 18)
+    legend_y = gy + gh + (14 if mobile else 16)
     H0 = legend_y + (16 if mobile else 18)
     H = H0 + 2 * P
 
@@ -192,34 +192,39 @@ def build(days, mobile=False):
     el.append(f'<rect class="tdy" x="{tx - 1.6:.1f}" y="{ty - 1.6:.1f}" width="{cell + 3.2:.1f}" '
               f'height="{cell + 3.2:.1f}" rx="2.4" fill="none" stroke="{ACC}" stroke-width="1"/>')
 
-    # last seven days, counted out
-    for i, d in enumerate(week7):
-        x = pad + i * d7_col
-        el.append(f'<text x="{x:.1f}" y="{d7_y:.1f}" font-family="DM" font-size="{d7_fs}" letter-spacing="1.1" '
-                  f'fill="{DIM}">{DAY[d["weekday"]]}</text>')
-        el.append(f'<text x="{x + (18 if mobile else 22):.1f}" y="{d7_y:.1f}" font-family="DM" '
-                  f'font-size="{d7_fs}" letter-spacing=".6" fill="{TYPE if d["contributionCount"] else DIM}">'
-                  f'{d["contributionCount"]}</text>')
-
-    # legend + source line
+    # footer row: active days on the left, last seven days in the middle, legend at the far right
     lx = W - (24 if mobile else 28)
-    step = 9 if mobile else 12
-    sw = cell * 0.8
-    more_w = 24 if mobile else 30
-    less_w = 24 if mobile else 30
-    el.append(f'<text x="{lx:.1f}" y="{legend_y + 6:.1f}" text-anchor="end" font-family="DM" '
-              f'font-size="{7 if mobile else 8}" letter-spacing="1.2" fill="{DIM}">MORE</text>')
+    step = 9 if mobile else 11
+    sw = max(5.0, cell * 0.7)
+    more_w = 24 if mobile else 28
+    less_w = 24 if mobile else 28
+    legend_w = less_w + 6 + 5 * step + 6 + more_w
+    f_fs = 7
+    fy = legend_y + 6
+    el.append(f'<text x="{lx:.1f}" y="{fy:.1f}" text-anchor="end" font-family="DM" '
+              f'font-size="{f_fs}" letter-spacing="1.1" fill="{DIM}">MORE</text>')
     swatch_end = lx - more_w - 6
     swatch_start = swatch_end - 5 * step + (step - sw)
     for i, op in enumerate((None, .22, .45, .72, 1.0)):
         fill = EMPTY if op is None else ACC
         o = '' if op is None else f' fill-opacity="{op}"'
-        el.append(f'<rect x="{swatch_start + i * step:.1f}" y="{legend_y - 1:.1f}" width="{sw:.1f}" '
+        el.append(f'<rect x="{swatch_start + i * step:.1f}" y="{fy - 7:.1f}" width="{sw:.1f}" '
                   f'height="{sw:.1f}" rx="1.4" fill="{fill}"{o}/>')
-    el.append(f'<text x="{swatch_start - 6:.1f}" y="{legend_y + 6:.1f}" text-anchor="end" font-family="DM" '
-              f'font-size="{7 if mobile else 8}" letter-spacing="1.2" fill="{DIM}">LESS</text>')
+    el.append(f'<text x="{swatch_start - 6:.1f}" y="{fy:.1f}" text-anchor="end" font-family="DM" '
+              f'font-size="{f_fs}" letter-spacing="1.1" fill="{DIM}">LESS</text>')
+
+    slot = 38 if mobile else 46
+    group_right = lx - legend_w - (10 if mobile else 16)
+    for i, d in enumerate(week7):
+        xr = group_right - (6 - i) * slot
+        el.append(f'<text x="{xr - 11:.1f}" y="{fy:.1f}" text-anchor="end" font-family="DM" '
+                  f'font-size="{f_fs}" letter-spacing=".9" fill="{DIM}">{DAY[d["weekday"]]}</text>')
+        el.append(f'<text x="{xr:.1f}" y="{fy:.1f}" text-anchor="end" font-family="DM" '
+                  f'font-size="{f_fs}" letter-spacing=".4" '
+                  f'fill="{TYPE if d["contributionCount"] else DIM}">{d["contributionCount"]}</text>')
+
     if not mobile:
-        el.append(f'<text x="{pad}" y="{legend_y + 6:.1f}" font-family="DM" font-size="8" letter-spacing="1.4" '
+        el.append(f'<text x="{pad}" y="{fy:.1f}" font-family="DM" font-size="{f_fs}" letter-spacing="1.2" '
                   f'fill="{DIM}">{active} ACTIVE DAYS  /  UPDATED {days[-1]["date"]}</text>')
 
     body = '\n'.join(el)
