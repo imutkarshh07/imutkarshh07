@@ -27,7 +27,7 @@ and web security.
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=1">
-    <img src="assets/work.svg?v=1" alt="Selected work: NoText, Focus League, Fasal Saathi, BCL, Valor Cup, ESpark" width="100%">
+    <img src="assets/work.svg?v=1" alt="Selected work, six projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building)." width="100%">
   </picture>
 </p>
 
