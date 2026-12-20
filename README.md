@@ -70,6 +70,13 @@
 <br>
 
 <picture>
+  <source media="(max-width: 640px)" srcset="assets/contrib-mobile.svg?v=1">
+  <img src="assets/contrib.svg?v=1" alt="Contribution card: total contributions over the last year, current streak and best streak, and the daily grid." width="100%">
+</picture>
+
+<br>
+
+<picture>
   <source media="(max-width: 640px)" srcset="assets/end-mobile.svg?v=1">
   <img src="assets/end.svg?v=1" alt="Let's build something meaningful." width="100%">
 </picture>
