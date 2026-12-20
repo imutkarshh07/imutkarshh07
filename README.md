@@ -1,102 +1,82 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=8">
-    <img src="assets/hero.svg?v=8" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
+    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=9">
+    <img src="assets/hero.svg?v=9" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
   </picture>
 </p>
 
 <br>
 
-<img src="assets/sec-about.svg?v=5" alt="01 // About, I learn by shipping" width="100%">
-
-I'm a B.Tech CSE (AI-ML) student, and almost everything I know came from building something
-with a deadline attached to it.
-
-A crop advisor for Bihar farmers, built solo in a three hour hackathon. An anonymous focus timer a
-study group now runs on. A study app that reads your own PDFs and tells you why your answers were
-wrong, not only that they were wrong.
-
-Two things decide whether I keep working on a project: how fast it feels, and whether it holds up
-when someone tries to break it. That is why most of what I build sits between frontend engineering
-and web security.
-
-> Turning ideas into impact.
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/about-mobile.svg?v=1">
+  <img src="assets/about.svg?v=1" alt="About: B.Tech CSE (AI-ML). Crop advisor for Bihar farmers, a focus timer, a PDF study app. Builds where frontend engineering meets web security. Turning ideas into impact." width="100%">
+</picture>
 
 <br>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=1">
-    <img src="assets/work.svg?v=1" alt="Selected work, six projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building)." width="100%">
+    <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=2">
+    <img src="assets/work.svg?v=2" alt="Selected work, six projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building)." width="100%">
   </picture>
 </p>
 
+<br>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/work-note-mobile.svg?v=1">
+  <img src="assets/work-note.svg?v=1" alt="Screenshots are live apps, not mockups." width="100%">
+</picture>
+
+<br>
+
 <p align="center">
-  <a href="https://github.com/imutkarshh07/NoText">NoText</a> ·
-  <a href="https://github.com/imutkarshh07/focus-league">Focus League</a> ·
-  <a href="https://fasal-saathi-eight.vercel.app/">Fasal Saathi</a> ·
-  <a href="https://box-cricket-league.onrender.com">BCL</a> ·
-  <a href="https://valorcup.vercel.app">Valor Cup</a> ·
-  <a href="https://github.com/imutkarshh07/Espark">ESpark</a>
+  <a href="https://github.com/imutkarshh07/NoText"><img src="assets/link-notext.svg" width="101" height="40" alt="NoText repository"></a>
+  <a href="https://github.com/imutkarshh07/focus-league"><img src="assets/link-focus.svg" width="141" height="40" alt="Focus League repository"></a>
+  <a href="https://fasal-saathi-eight.vercel.app/"><img src="assets/link-fasal.svg" width="141" height="40" alt="Fasal Saathi live site"></a>
+  <a href="https://box-cricket-league.onrender.com"><img src="assets/link-bcl.svg" width="79" height="40" alt="BCL live site"></a>
+  <a href="https://valorcup.vercel.app"><img src="assets/link-valor.svg" width="120" height="40" alt="Valor Cup live site"></a>
+  <a href="https://github.com/imutkarshh07/Espark"><img src="assets/link-espark.svg" width="99" height="40" alt="ESpark repository"></a>
 </p>
 
 <br>
 
-<img src="assets/sec-stack.svg?v=5" alt="03 // Stack, tools I've shipped with" width="100%">
-
-<p align="center"><code>React · TypeScript · Node · Python · Postgres · Supabase</code></p>
-
-<p align="center"><code>also: FastAPI · ChromaDB · Gemini API · Open-Meteo · service workers</code></p>
-
-<br>
-
-<img src="assets/sec-explore.svg?v=5" alt="04 // Currently exploring, what I'm learning right now" width="100%">
-
-```txt
-$ ls -1 ~/learning
-
-advanced-javascript
-  the language underneath the frameworks
-frontend-engineering
-  rendering, performance, design systems
-backend-development
-  APIs, auth, data modelling
-ai-applications
-  retrieval, prompting, useful apps
-cybersecurity
-  web app security, OWASP top 10
-ethical-hacking
-  recon, labs, how attacks work
-linux-networking
-  the layer everything else runs on
-```
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile.svg?v=1">
+  <img src="assets/stack.svg?v=1" alt="Stack: React, TypeScript, Node, Python, Postgres, Supabase. Also FastAPI, ChromaDB, Gemini API, Open-Meteo, service workers." width="100%">
+</picture>
 
 <br>
 
-<img src="assets/sec-hack.svg?v=5" alt="05 // Hackathons and collaboration, built under a clock and with other people" width="100%">
-
-Most of what I know about shipping came from these.
-
-**PromptWars x Quad**, December 2026. The problem statement dropped on the day and the clock
-gave everyone three hours. I went solo on the AgriTech Bihar track and shipped
-[Fasal Saathi](https://github.com/imutkarshh07/fasal-saathi): soil card reading, a flood risk model
-and a Hindi crop calendar, built and deployed inside the window. The lesson was not about writing
-code faster, it was about deciding what to leave out.
-
-**Valor Cup**, with [Sanny](https://github.com/Sanny1921). A real product with real users on campus,
-which is a different kind of pressure: seasons, teams, an admin panel and a phone page that has to
-open quickly on campus wifi.
-
-**BCL**, also with Sanny. A collaborative build for a box cricket league, where I worked on the website
-development and the UI.
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/explore-mobile.svg?v=1">
+  <img src="assets/explore.svg?v=1" alt="Currently exploring, $ ls -1 ~/learning: advanced-javascript, the language underneath; frontend-engineering, rendering, performance; backend-development, APIs, auth, data; ai-applications, retrieval, prompting; cybersecurity, OWASP top 10; linux-networking, the layer below." width="100%">
+</picture>
 
 <br>
 
-<img src="assets/sec-end.svg?v=5" alt="06 // End of file, still learning, still building" width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hack-mobile.svg?v=1">
+  <img src="assets/hack.svg?v=1" alt="Hackathons and collaboration. PromptWars x Quad, December 2026: solo on the AgriTech Bihar track, shipped Fasal Saathi in three hours. Valor Cup, with Sanny: campus product with real users, seasons and teams. BCL, with Sanny: box cricket league site and UI." width="100%">
+</picture>
 
-<p align="center">Let's build something meaningful.</p>
+<br>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/stats-mobile.svg?v=1">
+  <img src="assets/stats.svg?v=1" alt="By the numbers, live from GitHub: 12 public repositories, 12 stars across them, 3 followers." width="100%">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/end-mobile.svg?v=1">
+  <img src="assets/end.svg?v=1" alt="Let's build something meaningful." width="100%">
+</picture>
+
+<br>
 
 <p align="center">
-  <a href="https://github.com/imutkarshh07">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/utkarsh-mishra-2a16653ab/">LinkedIn</a>
+  <a href="https://github.com/imutkarshh07"><img src="assets/link-github.svg" width="99" height="40" alt="GitHub profile"></a>
+  <a href="https://www.linkedin.com/in/utkarsh-mishra-2a16653ab/"><img src="assets/link-linkedin.svg" width="113" height="40" alt="LinkedIn profile"></a>
 </p>
