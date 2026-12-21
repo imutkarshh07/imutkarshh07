@@ -1,7 +1,16 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=9">
-    <img src="assets/hero.svg?v=9" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
+    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=10">
+    <img src="assets/hero.svg?v=10" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
+  </picture>
+</p>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/id-mobile.svg?v=1">
+    <img src="assets/id.svg?v=1" alt="ID card: Utkarsh Mishra, GitHub handle imutkarshh07, with a QR code to his LinkedIn profile" width="100%">
   </picture>
 </p>
 
