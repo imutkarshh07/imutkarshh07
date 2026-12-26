@@ -65,8 +65,8 @@
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/hack-mobile.svg?v=2">
-  <img src="assets/hack.svg?v=1" alt="Hackathons and collaboration. PromptWars x Quad, December 2026: solo on the AgriTech Bihar track, shipped Fasal Saathi in three hours. Valor Cup, with Sanny: campus product with real users, seasons and teams. BCL, with Sanny: box cricket league site and UI." width="100%">
+  <source media="(max-width: 640px)" srcset="assets/hack-mobile.svg?v=3">
+  <img src="assets/hack.svg?v=2" alt="Hackathons and collaboration. PromptWars x Quad, December 2026: solo on the AgriTech Bihar track, shipped Fasal Saathi in three hours. Innovation Ideation round 1, November 2026: participated on Unstop in the ideation challenge. Hack-To-Ween 2026, November 2026: participated in Unstop's Halloween hackathon. Valor Cup, with Sanny: campus product with real users, seasons and teams. BCL, with Sanny: box cricket league site and UI." width="100%">
 </picture>
 
 <br>
