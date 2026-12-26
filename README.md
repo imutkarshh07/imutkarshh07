@@ -25,8 +25,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=2">
-    <img src="assets/work.svg?v=2" alt="Selected work, six projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building)." width="100%">
+    <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=3">
+    <img src="assets/work.svg?v=3" alt="Selected work, seven projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building), Xpilot (drone-based game, pre-launch, repo private until launch)." width="100%">
   </picture>
 </p>
 
