@@ -40,14 +40,14 @@
 <br>
 
 <p align="center">
-  <code><a href="https://github.com/imutkarshh07/NoText">01 // NOTEXT</a></code> &middot;
-  <code><a href="https://focus-league-app.vercel.app">02 // FOCUS LEAGUE</a></code> &middot;
-  <code><a href="https://fasal-saathi-eight.vercel.app/">03 // FASAL SAATHI</a></code> &middot;
-  <code><a href="https://box-cricket-league.onrender.com">04 // BCL</a></code> &middot;
-  <code><a href="https://valorcup.vercel.app">05 // VALOR CUP</a></code> &middot;
-  <code><a href="https://github.com/imutkarshh07/Espark">06 // ESPARK</a></code> &middot;
-  <code><a href="https://briefready-scope-twin-1ccv.vercel.app">07 // BRIEFREADY SCOPE TWIN</a></code> &middot;
-  <code>08 // XPILOT &middot; PRE-LAUNCH</code>
+  <a href="https://github.com/imutkarshh07/NoText"><img src="assets/wl-01.svg?v=1" width="85" height="24" alt="NoText repository"></a>
+  <a href="https://focus-league-app.vercel.app"><img src="assets/wl-02.svg?v=1" width="117" height="24" alt="Focus League live site"></a>
+  <a href="https://fasal-saathi-eight.vercel.app/"><img src="assets/wl-03.svg?v=1" width="117" height="24" alt="Fasal Saathi live site"></a>
+  <a href="https://box-cricket-league.onrender.com"><img src="assets/wl-04.svg?v=1" width="69" height="24" alt="BCL live site"></a>
+  <a href="https://valorcup.vercel.app"><img src="assets/wl-05.svg?v=1" width="101" height="24" alt="Valor Cup live site"></a>
+  <a href="https://github.com/imutkarshh07/Espark"><img src="assets/wl-06.svg?v=1" width="85" height="24" alt="ESpark repository"></a>
+  <a href="https://briefready-scope-twin-1ccv.vercel.app"><img src="assets/wl-07.svg?v=1" width="166" height="24" alt="BriefReady Scope Twin live site"></a>
+  <img src="assets/wl-08.svg?v=1" width="77" height="24" alt="Xpilot, pre-launch, no link">
 </p>
 
 <br>
