@@ -10,7 +10,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/id-mobile.svg?v=1">
-    <img src="assets/id.svg?v=1" alt="ID card: Utkarsh Mishra, GitHub handle imutkarshh07, with a QR code to his LinkedIn profile" width="100%">
+    <img src="assets/blueprint.svg?v=1" alt="Engineering blueprint: an exploded drawing of a device with three reference plates orbiting it - Utkarsh Mishra's portrait, the BriefReady deployment and a QR code to his LinkedIn profile" width="100%">
   </picture>
 </p>
 
