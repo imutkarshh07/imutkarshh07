@@ -25,8 +25,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=4">
-    <img src="assets/work.svg?v=4" alt="Selected work, eight projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building), BriefReady (requirement intelligence for project briefs, live, built with Sanny), Xpilot (drone-based game, pre-launch, repo private until launch)." width="100%">
+    <source media="(max-width: 640px)" srcset="assets/work-mobile.svg?v=5">
+    <img src="assets/work.svg?v=5" alt="Selected work, eight projects: NoText (prototype), Focus League (live), Fasal Saathi (live), BCL (live, built with Sanny), Valor Cup (building), ESpark (building), BriefReady (requirement intelligence for project briefs, live, built with Sanny), Xpilot (drone-based game, pre-launch, repo private until launch)." width="100%">
   </picture>
 </p>
 
@@ -40,12 +40,14 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/imutkarshh07/NoText"><img src="assets/link-notext.svg" width="101" height="40" alt="NoText repository"></a>
-  <a href="https://github.com/imutkarshh07/focus-league"><img src="assets/link-focus.svg" width="141" height="40" alt="Focus League repository"></a>
-  <a href="https://fasal-saathi-eight.vercel.app/"><img src="assets/link-fasal.svg" width="141" height="40" alt="Fasal Saathi live site"></a>
-  <a href="https://box-cricket-league.onrender.com"><img src="assets/link-bcl.svg" width="79" height="40" alt="BCL live site"></a>
-  <a href="https://valorcup.vercel.app"><img src="assets/link-valor.svg" width="120" height="40" alt="Valor Cup live site"></a>
-  <a href="https://github.com/imutkarshh07/Espark"><img src="assets/link-espark.svg" width="99" height="40" alt="ESpark repository"></a>
+  <code><a href="https://github.com/imutkarshh07/NoText">01 // NOTEXT</a></code> &middot;
+  <code><a href="https://focus-league-app.vercel.app">02 // FOCUS LEAGUE</a></code> &middot;
+  <code><a href="https://fasal-saathi-eight.vercel.app/">03 // FASAL SAATHI</a></code> &middot;
+  <code><a href="https://box-cricket-league.onrender.com">04 // BCL</a></code> &middot;
+  <code><a href="https://valorcup.vercel.app">05 // VALOR CUP</a></code> &middot;
+  <code><a href="https://github.com/imutkarshh07/Espark">06 // ESPARK</a></code> &middot;
+  <code><a href="https://briefready-scope-twin-1ccv.vercel.app">07 // BRIEFREADY SCOPE TWIN</a></code> &middot;
+  <code>08 // XPILOT &middot; PRE-LAUNCH</code>
 </p>
 
 <br>
