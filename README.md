@@ -47,7 +47,6 @@
   <a href="https://valorcup.vercel.app"><img src="assets/wl-05.svg?v=1" width="101" height="24" alt="Valor Cup live site"></a>
   <a href="https://github.com/imutkarshh07/Espark"><img src="assets/wl-06.svg?v=1" width="85" height="24" alt="ESpark repository"></a>
   <a href="https://briefready-scope-twin-1ccv.vercel.app"><img src="assets/wl-07.svg?v=1" width="166" height="24" alt="BriefReady Scope Twin live site"></a>
-  <img src="assets/wl-08.svg?v=1" width="77" height="24" alt="Xpilot, pre-launch, no link">
 </p>
 
 <br>
