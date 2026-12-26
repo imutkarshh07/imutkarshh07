@@ -85,7 +85,7 @@
 </g>
 <rect x="0.5" y="0.5" width="439" height="148" rx="16" fill="none" stroke="#f1ede5" stroke-opacity=".10"/>
 <rect x="24" y="23" width="3" height="20" fill="#e8753d"/>
-<text class="p" style="animation-delay:0.40s" x="24.0" y="38.0" font-family="DM" font-size="9" font-weight="400" letter-spacing="2.4" fill="#e8753d">BY THE NUMBERS</text>
+<text class="p" style="animation-delay:0.40s" x="32.0" y="38.0" font-family="DM" font-size="9" font-weight="400" letter-spacing="2.4" fill="#e8753d">BY THE NUMBERS</text>
 <text class="p" style="animation-delay:0.45s" x="416.0" y="38.0" text-anchor="end" font-family="DM" font-size="8.5" font-weight="400" letter-spacing="2" fill="#a9a9a5">LIVE FROM GITHUB</text>
 <rect x="24" y="52" width="392" height="1" fill="#f1ede5" fill-opacity=".12"/>
 <ellipse class="numg" style="animation-delay:-0.00s" cx="46.0" cy="93.8" rx="26" ry="17" fill="url(#glow)"/>

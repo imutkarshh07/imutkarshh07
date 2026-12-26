@@ -46,7 +46,7 @@
 </g>
 <rect x="0.5" y="0.5" width="439" height="260" rx="16" fill="none" stroke="#f1ede5" stroke-opacity=".10"/>
 <rect class="bar" x="24" y="24" width="3" height="40" fill="#e8753d"/>
-<text class="eb" x="34" y="38" font-family="DM" font-size="9" letter-spacing="2.4" fill="#e8753d">CONTRIBUTIONS // LAST 12 MONTHS</text>
+<text class="eb" x="32" y="38" font-family="DM" font-size="9" letter-spacing="2.4" fill="#e8753d">CONTRIBUTIONS // LAST 12 MONTHS</text>
 <text class="tt" x="24" y="64" font-family="BC" font-weight="800" font-size="23" letter-spacing="-0.4" fill="#f1ede5">THE WORK, DAY BY DAY</text>
 <text class="sec" x="416" y="38" text-anchor="end" font-family="DM" font-size="8.5" letter-spacing="2" fill="#a9a9a5">GITHUB</text>
 <rect class="ln" x="24" y="76" width="392" height="1" fill="#f1ede5" fill-opacity=".12"/>

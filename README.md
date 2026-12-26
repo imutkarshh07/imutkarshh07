@@ -17,7 +17,7 @@
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/about-mobile.svg?v=2">
+  <source media="(max-width: 640px)" srcset="assets/about-mobile.svg?v=3">
   <img src="assets/about.svg?v=2" alt="About: B.Tech CSE (AI-ML). Fasal Saathi, a flood-aware crop advisor for Bihar farmers live in Hindi. Focus League, a study timer with a server-stamped leaderboard. Espark, a PDF study app that explains why an answer was wrong. Xpilot, a drone-based game, pre-launch. Frontend engineering on the surface, web security underneath. 4 hackathons, 7 projects, 4 live deploys. Turning ideas into impact." width="100%">
 </picture>
 
@@ -51,42 +51,42 @@
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/stack-mobile.svg?v=1">
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile.svg?v=2">
   <img src="assets/stack.svg?v=1" alt="Stack: React, TypeScript, Node, Python, Postgres, Supabase. Also FastAPI, ChromaDB, Gemini API, Open-Meteo, service workers." width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/explore-mobile.svg?v=1">
+  <source media="(max-width: 640px)" srcset="assets/explore-mobile.svg?v=2">
   <img src="assets/explore.svg?v=1" alt="Currently exploring, $ ls -1 ~/learning: advanced-javascript, the language underneath; frontend-engineering, rendering, performance; backend-development, APIs, auth, data; ai-applications, retrieval, prompting; cybersecurity, OWASP top 10; linux-networking, the layer below." width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/hack-mobile.svg?v=1">
+  <source media="(max-width: 640px)" srcset="assets/hack-mobile.svg?v=2">
   <img src="assets/hack.svg?v=1" alt="Hackathons and collaboration. PromptWars x Quad, December 2026: solo on the AgriTech Bihar track, shipped Fasal Saathi in three hours. Valor Cup, with Sanny: campus product with real users, seasons and teams. BCL, with Sanny: box cricket league site and UI." width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/stats-mobile.svg?v=1">
+  <source media="(max-width: 640px)" srcset="assets/stats-mobile.svg?v=2">
   <img src="assets/stats.svg?v=1" alt="By the numbers, live from GitHub: 12 public repositories, 12 stars across them, 3 followers." width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/contrib-mobile.svg?v=1">
+  <source media="(max-width: 640px)" srcset="assets/contrib-mobile.svg?v=2">
   <img src="assets/contrib.svg?v=1" alt="Contribution card: total contributions over the last year, current streak and best streak, and the daily grid." width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/end-mobile.svg?v=1">
+  <source media="(max-width: 640px)" srcset="assets/end-mobile.svg?v=2">
   <img src="assets/end.svg?v=1" alt="Let's build something meaningful." width="100%">
 </picture>
 
