@@ -17,8 +17,8 @@
 <br>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/about-mobile.svg?v=1">
-  <img src="assets/about.svg?v=1" alt="About: B.Tech CSE (AI-ML). Crop advisor for Bihar farmers, a focus timer, a PDF study app. Builds where frontend engineering meets web security. Turning ideas into impact." width="100%">
+  <source media="(max-width: 640px)" srcset="assets/about-mobile.svg?v=2">
+  <img src="assets/about.svg?v=2" alt="About: B.Tech CSE (AI-ML). Fasal Saathi, a flood-aware crop advisor for Bihar farmers live in Hindi. Focus League, a study timer with a server-stamped leaderboard. Espark, a PDF study app that explains why an answer was wrong. Xpilot, a drone-based game, pre-launch. Frontend engineering on the surface, web security underneath. 4 hackathons, 7 projects, 4 live deploys. Turning ideas into impact." width="100%">
 </picture>
 
 <br>
