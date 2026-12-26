@@ -40,7 +40,7 @@
       @keyframes pl{{0%,100%{{opacity:.4}}50%{{opacity:1}}}}
       @keyframes bl{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
 
-      .lift{animation:lft 16s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-3.10s}
+      .lift{animation:none}
       @keyframes lft{0%,66%,100%{transform:translateY(0)}78%{transform:translateY(-5px)}90%{transform:translateY(-3px)}}
       .halo{opacity:0;animation:hlg 16s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-3.10s}
       @keyframes hlg{0%,64%,100%{opacity:0}78%{opacity:.5}90%{opacity:.26}}
