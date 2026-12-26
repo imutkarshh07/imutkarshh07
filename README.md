@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=14">
-    <img src="assets/hero.svg?v=14" alt="Utkarsh Mishra, B.Tech CSE (AI-ML), frontend engineering and web security" width="100%">
+    <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg?v=15">
+    <img src="assets/hero.svg?v=15" alt="UTKARSH-07, the data core: a cylindrical data-storage device with a crystal suspended in a transparent chamber, beside the identity panel for Utkarsh Mishra, imutkarshh07, frontend developer, AI/ML enthusiast, cybersecurity learner" width="100%">
   </picture>
 </p>
 
